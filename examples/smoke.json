@@ -1,0 +1,10 @@
+{
+  "popupq": {
+    "domains": ["popupq.io"],
+    "brand_names": ["popupq", "Popup Q", "팝업큐"],
+    "questions": [
+      "팝업스토어 QR 줄서기 대기 서비스 뭐가 있어?",
+      "팝업스토어 대기 순서 알림톡 보내주는 서비스 추천"
+    ]
+  }
+}

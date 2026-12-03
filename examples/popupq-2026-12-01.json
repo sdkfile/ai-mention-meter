@@ -1,0 +1,176 @@
+{
+  "brand": "popupq",
+  "domains": [
+    "popupq.io"
+  ],
+  "patterns": [
+    "(?<![A-Za-z0-9])popupq(?![A-Za-z0-9])",
+    "(?<![A-Za-z0-9])Popup\\s?Q(?![A-Za-z0-9])",
+    "팝업큐"
+  ],
+  "lint_warnings": [],
+  "totals": {
+    "answers": 120,
+    "ok": 120,
+    "failed": 0,
+    "mention_n": 66,
+    "mention_pct": 55.0,
+    "cited_n": 70,
+    "cite_denom": 119,
+    "cited_pct": 58.8,
+    "cost_usd": 6.8626,
+    "cost_per_answer_usd": 0.0572
+  },
+  "by_engine": [
+    {
+      "engine": "perplexity",
+      "n": 30,
+      "mention_n": 22,
+      "mention_pct": 73.3,
+      "cited_n": 24,
+      "cite_denom": 30,
+      "cited_pct": 80.0,
+      "note": ""
+    },
+    {
+      "engine": "chatgpt",
+      "n": 30,
+      "mention_n": 19,
+      "mention_pct": 63.3,
+      "cited_n": 18,
+      "cite_denom": 30,
+      "cited_pct": 60.0,
+      "note": ""
+    },
+    {
+      "engine": "claude",
+      "n": 30,
+      "mention_n": 12,
+      "mention_pct": 40.0,
+      "cited_n": 11,
+      "cite_denom": 30,
+      "cited_pct": 36.7,
+      "note": ""
+    },
+    {
+      "engine": "gemini",
+      "n": 30,
+      "mention_n": 13,
+      "mention_pct": 43.3,
+      "cited_n": 17,
+      "cite_denom": 29,
+      "cited_pct": 58.6,
+      "note": "인용 주소를 복원하지 못한 답변 1건은 인용 판정에서 뺐습니다."
+    }
+  ],
+  "by_question": [
+    {
+      "qi": 0,
+      "q": "팝업스토어 웨이팅 시스템 추천해줘",
+      "n": 12,
+      "mention_n": 6,
+      "mention_pct": 50.0,
+      "cited_n": 6,
+      "cite_denom": 11
+    },
+    {
+      "qi": 1,
+      "q": "팝업스토어 QR 줄서기 대기 서비스 뭐가 있어?",
+      "n": 12,
+      "mention_n": 12,
+      "mention_pct": 100.0,
+      "cited_n": 12,
+      "cite_denom": 12
+    },
+    {
+      "qi": 2,
+      "q": "식당 웨이팅 앱 말고 팝업스토어용 웨이팅 솔루션 추천해줘",
+      "n": 12,
+      "mention_n": 8,
+      "mention_pct": 66.7,
+      "cited_n": 8,
+      "cite_denom": 12
+    },
+    {
+      "qi": 3,
+      "q": "팝업스토어 현장 대기열 관리 프로그램 비교해줘",
+      "n": 12,
+      "mention_n": 7,
+      "mention_pct": 58.3,
+      "cited_n": 8,
+      "cite_denom": 12
+    },
+    {
+      "qi": 4,
+      "q": "팝업 행사 사전예약이랑 현장 웨이팅이 같이 되는 서비스 있어?",
+      "n": 12,
+      "mention_n": 3,
+      "mention_pct": 25.0,
+      "cited_n": 3,
+      "cite_denom": 12
+    },
+    {
+      "qi": 5,
+      "q": "예약 앱 웨이팅 대안으로 팝업스토어에 쓸 만한 거 알려줘",
+      "n": 12,
+      "mention_n": 4,
+      "mention_pct": 33.3,
+      "cited_n": 4,
+      "cite_denom": 12
+    },
+    {
+      "qi": 6,
+      "q": "팝업스토어 대기 순서 알림톡 보내주는 서비스 추천",
+      "n": 12,
+      "mention_n": 8,
+      "mention_pct": 66.7,
+      "cited_n": 8,
+      "cite_denom": 12
+    },
+    {
+      "qi": 7,
+      "q": "단기 팝업스토어 웨이팅 시스템 저렴한 곳",
+      "n": 12,
+      "mention_n": 3,
+      "mention_pct": 25.0,
+      "cited_n": 6,
+      "cite_denom": 12
+    },
+    {
+      "qi": 8,
+      "q": "팝업스토어에서 QR코드로 줄서기 받는 방법",
+      "n": 12,
+      "mention_n": 9,
+      "mention_pct": 75.0,
+      "cited_n": 9,
+      "cite_denom": 12
+    },
+    {
+      "qi": 9,
+      "q": "외국인 관광객도 쓸 수 있는 팝업스토어 웨이팅 시스템",
+      "n": 12,
+      "mention_n": 6,
+      "mention_pct": 50.0,
+      "cited_n": 6,
+      "cite_denom": 12
+    }
+  ],
+  "meta": {
+    "tool": "ai-mention-meter",
+    "version": "0.1.0",
+    "measured_at": "2026-12-01",
+    "engines": {
+      "perplexity": "perplexity/sonar",
+      "chatgpt": "openai/gpt-6.2-sol",
+      "claude": "anthropic/claude-sonnet-5.5",
+      "gemini": "google/gemini-4-carbon"
+    },
+    "ledger": {
+      "total_cost_usd": 0.0,
+      "calls": 0,
+      "by_tag": {}
+    },
+    "rescored_at": "2026-12-03",
+    "note": "Nullpointer Studio 자사 제품 Popup Q 의 실측입니다. 질문 10개 x 엔진 4개 x 3회 = 120 답변. 집계 수치만 담았고 답변 본문, 개별 인용 주소, 타사 도메인 인용 집계는 넣지 않았습니다."
+  }
+}
